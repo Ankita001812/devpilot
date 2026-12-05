@@ -1,4 +1,6 @@
 flask
 flask-cors
 requests
-python-dotenv
+pymongo
+pytest
+gunicorn

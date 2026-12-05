@@ -1,0 +1,15 @@
+{
+  "name": "devpilot",
+  "displayName": "DevPilot",
+  "version": "0.0.1",
+  "publisher": "yourname",
+  "engines": { "vscode": "^1.85.0" },
+  "main": "./out/extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "viewsContainers": { "activitybar": [{ "id": "devpilot", "title": "DevPilot", "icon": "media/icon.svg" }] },
+    "views": { "devpilot": [{ "type": "webview", "id": "devpilot.chat", "name": "Chat" }] }
+  },
+  "scripts": { "compile": "tsc -p ./" },
+  "devDependencies": { "@types/vscode": "^1.85.0", "@types/node": "^18.0.0", "typescript": "^5.3.0" }
+}
